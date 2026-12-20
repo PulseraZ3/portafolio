@@ -19,9 +19,9 @@ function Header() {
 
     return (
         <>
-            <header>
+            <header className="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
                 <div className="
-        py-6
+        py-2
         flex flex-col
         items-center
         gap-6

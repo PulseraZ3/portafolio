@@ -7,14 +7,18 @@ function HeroAbout() {
         <section
             id="about"
             className="
-                flex flex-col items-center
-                px-6 py-12
-                text-center
-                gap-5
-                md:flex-row md:text-left
-                md:justify-between
-                md:gap-12
-                md:py-24
+                scroll-mt-24
+        flex flex-col items-center
+        px-6 py-12
+        text-center
+        gap-5
+        md:flex-row md:text-left
+        md:justify-center
+        md:gap-16
+        md:py-24
+        min-h-[80vh]
+        border-b border-neutral-200
+        dark:border-neutral-800
             "
         >
             {/* Avatar */}

@@ -3,11 +3,32 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
-
+html {
+  scroll-behavior: smooth;
+}
 @theme {
   --color-regal-blue: #42BF2C; 
   --font-Karla: "Karla"  , system-ui;
   --font-Ital: "Source Code Pro", monospace;
-      --color-background: #ffffff;
+    --color-background: #ffffff;
     --color-background-dark: #0B1120;
+}
+
+@utility scrollbar-custom {
+  scrollbar-width: thin;
+  scrollbar-color: #42BF2C transparent;
+
+  &::-webkit-scrollbar {
+    height: 6px;
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #42BF2C;
+    border-radius: 10px;
+  }
 }
