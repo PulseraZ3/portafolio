@@ -103,7 +103,9 @@ function HeroAbout() {
                     </a>
 
                     <a
-                        href="#contact"
+                        href="/cv.pdf"
+                        target="_blank"
+                        rel="noreferrer"
                         className="
                             px-5 py-3 rounded-lg
                             border border-neutral-500
@@ -112,7 +114,7 @@ function HeroAbout() {
                             dark:text-white
                         "
                     >
-                        Contactarme
+                        Mas de mi
                     </a>
                 </div>
             </div>
