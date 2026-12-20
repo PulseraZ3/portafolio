@@ -31,7 +31,7 @@ function Header() {
                     {/* Logo */}
                     <div>
                         <a
-                            className="font-mono text-2xl md:text-3xl cursor-pointer"
+                            className="font-mono text-2xl md:text-3xl cursor-pointer dark:text-white"
                             target="_blank"
                             rel="noreferrer"
                             href="https://www.linkedin.com/in/leonardo-favio-jimenez-layme-b99812343/"
@@ -50,6 +50,7 @@ function Header() {
                 text-base
                 md:gap-8
                 md:text-xl
+                dark:text-white
             ">
                             <li><a href="#about" className="hover:text-regal-blue">Sobre mí</a></li>
                             <li><a href="#statistics" className="hover:text-regal-blue">Estadísticas</a></li>
