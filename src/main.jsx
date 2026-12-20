@@ -6,6 +6,7 @@ import Header from './components/Header.jsx'
 import HeroAbout from './components/HeroAbout.jsx'
 import Footer from './components/Footer.jsx'
 import HeroProyectos from './components/heroProyectos.jsx'
+import HeroSkills from './components/HeroSkills.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -13,6 +14,7 @@ createRoot(document.getElementById('root')).render(
       <Header />
       <HeroAbout />
       <HeroProyectos />
+      <HeroSkills />
       <Footer/>
     </div>
 
