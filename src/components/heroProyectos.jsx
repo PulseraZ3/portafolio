@@ -7,8 +7,17 @@ import motosPagina from '../assets/motosPagina.png'
 import cupones from '../assets/cupones.png'
 import plazavea from '../assets/plazavea.png'
 import admin from '../assets/admin.png'
+import agente from '../assets/agente.png'
 
 const proyectos = [
+    {
+        nombre: 'Agente Tienda',
+        descripcion: 'Chatbot para  tienda',
+        imagen: agente,
+        tecnologias: ['Python', 'FastApi', 'Gemini IA'],
+        github: 'https://github.com/PulseraZ3/FastApiMarketPlace',
+        demo: 'https://unymarket-agent.onrender.com/v1',
+    },
     {
         nombre: 'Warstrategy',
         descripcion: 'Juego de estrategia por turnos desarrollado en C++.',
