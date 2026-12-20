@@ -53,7 +53,6 @@ function Header() {
                 dark:text-white
             ">
                             <li><a href="#about" className="hover:text-regal-blue">Sobre mí</a></li>
-                            <li><a href="#statistics" className="hover:text-regal-blue">Estadísticas</a></li>
                             <li><a href="#projects" className="hover:text-regal-blue">Proyectos</a></li>
                             <li><a href="#skills" className="hover:text-regal-blue">Habilidades</a></li>
                             <li>

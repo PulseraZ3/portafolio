@@ -86,7 +86,8 @@ function HeroAbout() {
                     gap-3 mt-7
                 ">
                     <a
-                        href="#projects"
+                        href="https://github.com/PulseraZ3"
+                        target='blank'
                         className="
                             px-5 py-3 rounded-lg
                             bg-regal-blue text-white
