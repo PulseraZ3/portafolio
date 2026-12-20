@@ -12,6 +12,7 @@ function Footer() {
                 gap-8
                 font-mono
                 text-base
+                my-3
                 md:gap-16
                 md:text-xl
                 dark:text-white
