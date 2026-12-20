@@ -4,6 +4,9 @@ import '../App.css'
 import warstrategyImg from '../assets/warstrategy.png'
 import paintDiscreto from '../assets/paintDiscreto.png'
 import motosPagina from '../assets/motosPagina.png'
+import cupones from '../assets/cupones.png'
+import plazavea from '../assets/plazavea.png'
+import admin from '../assets/admin.png'
 
 const proyectos = [
     {
@@ -31,20 +34,28 @@ const proyectos = [
         demo: 'https://proyecto-a2-ql7v.vercel.app/',
     },
     {
-        nombre: 'Warstrategy',
-        descripcion: 'Juego de estrategia por turnos desarrollado en C++.',
-        imagen: warstrategyImg,
-        tecnologias: ['C++', 'POO', 'Algoritmos'],
-        github: 'https://github.com/',
-        demo: null,
+        nombre: 'Cupones-app',
+        descripcion: 'Sistema de cupones para san valentin',
+        imagen: cupones,
+        tecnologias: ['React', 'Tailwind', 'Proyecto Propio'],
+        github: 'https://github.com/PulseraZ3/Cupones-app',
+        demo: 'https://cupones-app-rho.vercel.app/',
     },
     {
-        nombre: 'Warstrategy',
-        descripcion: 'Juego de estrategia por turnos desarrollado en C++.',
-        imagen: warstrategyImg,
-        tecnologias: ['C++', 'POO', 'Algoritmos'],
-        github: 'https://github.com/',
-        demo: null,
+        nombre: 'Admin Page',
+        descripcion: 'Pagina de administrador de una pagina web tipo Plaza vea' ,
+        imagen: admin,
+        tecnologias: ['Spring boot', 'MYSQL', 'Thymeleaf', 'Render','tidbcloud'],
+        github: 'https://github.com/PulseraZ3/PlazaVea-LenguajeProgramacion',
+        demo: 'https://plazavea-lenguajeprogramacion.onrender.com/plazavea/',
+    },
+    {
+        nombre: 'Plaza vea Page',
+        descripcion: 'Front end conectado con una admin page tipo Plaza vea' ,
+        imagen: plazavea,
+        tecnologias: ['Spring boot', 'MYSQL', 'Thymeleaf', 'Render','tidbcloud'],
+        github: 'https://github.com/PulseraZ3/PlazaVea-LenguajeProgramacion',
+        demo: 'https://plazavea-lenguajeprogramacion.onrender.com/plazavea/',
     }
 ]
 
